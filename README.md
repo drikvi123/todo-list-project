@@ -1,2 +1,6 @@
-# todo-list-project
-a simple to-do list project for task management
+## Features
+
+- Add new tasks
+- Edit existing tasks
+- Delete tasks
+- Mark tasks as completed
